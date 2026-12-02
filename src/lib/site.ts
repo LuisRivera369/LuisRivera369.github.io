@@ -28,8 +28,8 @@ export const siteUrl = `${siteOrigin}${basePath}`;
  * Prefixes a public asset with `basePath`.
  *
  * `next/image` with `unoptimized` (required by static export) returns `src`
- * untouched, so `/imagenes/luis.jpg` would resolve to the domain root instead
- * of `/<repo>/imagenes/luis.jpg`.
+ * untouched, so `/imagenes/fotos/me.webp` would resolve to the domain root
+ * instead of `/<repo>/imagenes/fotos/me.webp`.
  */
 export function assetPath(path: string): string {
   if (!path.startsWith("/") || path.startsWith("//")) return path;

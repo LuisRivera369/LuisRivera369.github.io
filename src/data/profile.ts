@@ -6,7 +6,7 @@ export const profile: Profile = {
     en: "Full Stack Developer",
     es: "Desarrollador Full Stack",
   },
-  photo: "/imagenes/luis.jpg",
+  photo: "/imagenes/fotos/me.webp",
   cvUrl: "/documentos/CV-Luis-Rivera.pdf",
   social: {
     linkedin: "https://www.linkedin.com/in/luis-rivera-a98166221",
