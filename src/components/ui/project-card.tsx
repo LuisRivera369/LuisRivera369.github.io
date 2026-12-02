@@ -24,6 +24,7 @@ export function ProjectCard({
   const t = useTranslations("projects.detail");
   const title = project.title[locale];
   const href = `/projects/${project.slug}`;
+  const images = project.images?.length ? project.images : [project.image];
 
   return (
     <article
@@ -33,19 +34,32 @@ export function ProjectCard({
       )}
       style={style}
     >
-      <figure className="relative h-48 overflow-hidden rounded-t-box">
+      <figure className="relative aspect-video w-full overflow-hidden rounded-t-box">
         <Link
           href={href}
           aria-label={t("viewProjectAria", { title })}
           className="group relative block h-full w-full"
         >
           <Image
-            src={assetPath(project.image)}
+            src={assetPath(images[0])}
             alt={title}
             fill
-            className="object-cover transition-transform duration-500 group-hover:scale-105"
+            className={cn(
+              "object-cover transition-opacity duration-300",
+              images.length > 1 && "group-hover:opacity-0 group-focus-visible:opacity-0 motion-reduce:transition-none",
+            )}
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           />
+          {images.length > 1 && (
+            <Image
+              src={assetPath(images[1])}
+              alt=""
+              aria-hidden="true"
+              fill
+              className="object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transition-none"
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            />
+          )}
         </Link>
       </figure>
 
@@ -98,7 +112,7 @@ export function ProjectCard({
         {/* Tags */}
         <div className="mt-3 flex flex-wrap gap-2">
           {project.tags.map((tag) => (
-            <Badge key={tag} variant="primary" className="text-xs">
+            <Badge key={tag} variant="neutral" className="text-xs">
               {tag}
             </Badge>
           ))}

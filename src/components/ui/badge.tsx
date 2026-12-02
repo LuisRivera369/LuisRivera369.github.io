@@ -12,7 +12,7 @@ const variantMap: Record<BadgeVariant, string> = {
   primary: "text-primary bg-primary/5 border-primary/20",
   secondary: "badge text-primary badge-secondary",
   accent: "badge text-primary badge-accent",
-  neutral: "badge text-primary badge-neutral",
+  neutral: "text-base-content/80 bg-base-200 border-base-content/25",
 };
 
 export function Badge({ children, variant = "primary", className }: BadgeProps) {

@@ -18,7 +18,7 @@ Building robust, scalable applications with modern web technologies — from dat
 
 </div>
 
-![Portfolio preview](public/imagenes/projects/portafolio.webp)
+![Portfolio preview](public/imagenes/projects/portfolio-website/portafolio.webp)
 
 ## About
 

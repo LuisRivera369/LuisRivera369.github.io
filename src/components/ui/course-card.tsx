@@ -61,7 +61,7 @@ export function CourseCard({ course, locale, className, style }: CourseCardProps
         </p>
 
         <div className="card-actions mt-3 items-center justify-between">
-          <Badge variant="primary" className="text-xs">
+          <Badge variant="neutral" className="text-xs">
             {t(course.category)}
           </Badge>
 

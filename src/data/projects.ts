@@ -34,7 +34,11 @@ export const projects: readonly Project[] = [
       es: "Desarrollador Full Stack",
     },
     year: 2025,
-    image: "/imagenes/projects/andes-shop.webp",
+    image: "/imagenes/projects/andes-shop/andes-shop-home.webp",
+    images: [
+      "/imagenes/projects/andes-shop/andes-shop-home.webp",
+      "/imagenes/projects/andes-shop/andes-shop-catalog.webp",
+    ],
     tags: [
       "Next.js",
       "Checkout Pro MP",
@@ -50,8 +54,8 @@ export const projects: readonly Project[] = [
   {
     slug: "taskuy",
     title: {
-      en: "Taskuy",
-      es: "Taskuy",
+      en: "Taskuy: Task Manager",
+      es: "Taskuy: Administrador de tareas",
     },
     summary: {
       en: "Real-time collaborative Kanban board powered by Supabase Realtime.",
@@ -80,7 +84,11 @@ export const projects: readonly Project[] = [
       es: "Desarrollador Full Stack",
     },
     year: 2025,
-    image: "/imagenes/task-manager-app-2.webp",
+    image: "/imagenes/projects/taskuy/taskuy-tablero.webp",
+    images: [
+      "/imagenes/projects/taskuy/taskuy-tablero.webp",
+      "/imagenes/projects/taskuy/taskuy-tablero-menu.webp",
+    ],
     tags: [
       "Next.js",
       "TypeScript",
@@ -94,29 +102,71 @@ export const projects: readonly Project[] = [
     liveUrl: "http://taskuy-task-manager.vercel.app/",
   },
   {
+    slug: "pizza-hot",
+    title: {
+      en: "Pizza Hot: Build Your Pizza",
+      es: "Pizza Hot: Arma tu pizza",
+    },
+    summary: {
+      en: "Mobile-first pizzeria landing page with a visual pizza builder. Static demo with no backend integration.",
+      es: "Landing page mobile-first para una pizzería, con un configurador visual de pizzas. Demo estática sin integración de backend.",
+    },
+    description: {
+      en: "A responsive landing page for Pizza Hot, an Arequipa-based pizzeria, featuring a visual pizza configurator. Visitors can choose a size, add up to four ingredients, and review the pizza summary and total. This is a static visual demo; it is not connected to Supabase or an ordering backend.",
+      es: "Landing page responsive para Pizza Hot, una pizzería arequipeña, con un configurador visual de pizzas. Se puede elegir el tamaño, agregar hasta cuatro ingredientes y revisar el resumen y el total. Es una demo visual estática: aún no está conectada a Supabase ni a un backend de pedidos.",
+    },
+    highlights: {
+      en: [
+        "Mobile-first responsive layout for the pizzeria landing page and pizza builder",
+        "Pizza customization UI with size selection and up to four ingredients",
+        "Order summary and price display, presented as a static visual demo",
+        "Built with Next.js 16, TypeScript and Tailwind CSS",
+      ],
+      es: [
+        "Diseño responsive mobile-first para la landing page y el configurador de pizzas",
+        "Interfaz de personalización con selección de tamaño y hasta cuatro ingredientes",
+        "Resumen del pedido y visualización del precio en una demo visual estática",
+        "Construido con Next.js 16, TypeScript y Tailwind CSS",
+      ],
+    },
+    role: {
+      en: "Frontend Developer",
+      es: "Desarrollador Frontend",
+    },
+    year: 2026,
+    image: "/imagenes/projects/pizza-hot/pizza-hot-home.webp",
+    images: [
+      "/imagenes/projects/pizza-hot/pizza-hot-home.webp",
+      "/imagenes/projects/pizza-hot/pizza-hot-armar-pizza.webp",
+    ],
+    tags: ["Next.js 16", "TypeScript", "Tailwind CSS"],
+    category: "programming",
+    liveUrl: "https://pizza-hot-web.vercel.app/",
+  },
+  {
     slug: "pokedex-app",
     title: {
       en: "Pokedex App",
       es: "Pokedex App",
     },
     summary: {
-      en: "Pokédex web app that queries PokéAPI for evolutions, moves, abilities and stats.",
-      es: "Aplicación web Pokédex que consulta PokéAPI para evoluciones, ataques, habilidades y estadísticas.",
+      en: "React 19 Pokédex for exploring Pokémon data from PokéAPI.",
+      es: "Pokédex en React 19 para explorar datos de Pokémon desde PokéAPI.",
     },
     description: {
-      en: "A browser-based Pokédex focused on fast lookups. Each entry pulls evolutions, moves, abilities and base stats from the PokéAPI, with client-side caching so navigating back and forth between Pokémon stays instant.",
-      es: "Una Pokédex en el navegador enfocada en consultas rápidas. Cada entrada obtiene evoluciones, ataques, habilidades y estadísticas base desde PokéAPI, con caché en el cliente para que navegar entre Pokémon sea instantáneo.",
+      en: "A React 19 Pokédex for searching and exploring Pokémon. It retrieves details such as evolutions, moves, abilities and base stats from PokéAPI, while TanStack handles API data and caching and Zustand manages client-side state. The responsive interface is styled with Tailwind CSS.",
+      es: "Una Pokédex desarrollada con React 19 para buscar y explorar Pokémon. Obtiene de PokéAPI datos como evoluciones, ataques, habilidades y estadísticas base; TanStack gestiona las consultas y la caché, y Zustand maneja el estado en el cliente. La interfaz responsive está construida con Tailwind CSS.",
     },
     highlights: {
       en: [
-        "Search and browse Pokémon with instant client-side filtering",
-        "Detail views for evolution chains, moves, abilities and base stats",
-        "PokéAPI integration with caching to avoid duplicate requests",
+        "Search and browse Pokémon with a responsive React 19 interface",
+        "Detail views for evolution chains, moves, abilities and base stats from PokéAPI",
+        "TanStack for API data and caching, with Zustand for client-side state",
       ],
       es: [
-        "Búsqueda y navegación de Pokémon con filtrado instantáneo en el cliente",
-        "Vistas de detalle con cadena evolutiva, ataques, habilidades y estadísticas base",
-        "Integración con PokéAPI y caché para evitar peticiones duplicadas",
+        "Búsqueda y navegación de Pokémon con una interfaz responsive en React 19",
+        "Vistas de detalle con evoluciones, ataques, habilidades y estadísticas base desde PokéAPI",
+        "TanStack para consultas y caché, y Zustand para el estado en el cliente",
       ],
     },
     role: {
@@ -124,8 +174,8 @@ export const projects: readonly Project[] = [
       es: "Desarrollador Frontend",
     },
     year: 2024,
-    image: "/imagenes/projects/pokedex-app.webp",
-    tags: ["Node.js", "Express", "MongoDB", "WebSocket"],
+    image: "/imagenes/projects/pokedex-app/pokedex-app.webp",
+    tags: ["React", "TanStack", "Zustand", "Tailwind CSS", "PokéAPI"],
     category: "programming",
     liveUrl: "https://pokedex-app-ultimate.vercel.app/",
   },
@@ -160,7 +210,7 @@ export const projects: readonly Project[] = [
       es: "Desarrollador Full Stack",
     },
     year: 2024,
-    image: "/imagenes/projects/geo-tiff-app.webp",
+    image: "/imagenes/projects/geo-tiff-app/geo-tiff-app.webp",
     tags: ["Python", "GeoTIFF", "Rasterio", "Flask", "API REST", "JSON"],
     category: "programming",
     githubUrl: "https://github.com/LuisRivera369/geo-tiff-app",
@@ -199,7 +249,7 @@ export const projects: readonly Project[] = [
       es: "Analista de Datos y Desarrollador BI",
     },
     year: 2025,
-    image: "/imagenes/projects/footloose.webp",
+    image: "/imagenes/projects/footloose-dashboard/footloose.webp",
     tags: [
       "Power BI",
       "Databricks",
@@ -247,7 +297,7 @@ export const projects: readonly Project[] = [
       es: "Desarrollador Frontend",
     },
     year: 2026,
-    image: "/imagenes/projects/portafolio.webp",
+    image: "/imagenes/projects/portfolio-website/portafolio.webp",
     tags: ["Next.js", "TypeScript", "DaisyUI", "i18n"],
     category: "programming",
     githubUrl: "https://github.com/LuisRivera369/portfolio",
@@ -262,11 +312,12 @@ export function getProjects(): readonly Project[] {
 /** Card-only projection: omits detail-page copy from the client payload. */
 export function getProjectCards(): readonly ProjectCardData[] {
   return projects.map(
-    ({ slug, title, summary, image, tags, category, githubUrl, liveUrl }) => ({
+    ({ slug, title, summary, image, images, tags, category, githubUrl, liveUrl }) => ({
       slug,
       title,
       summary,
       image,
+      images,
       tags,
       category,
       githubUrl,

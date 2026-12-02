@@ -18,7 +18,7 @@ Construyo aplicaciones robustas y escalables con tecnologías web modernas — d
 
 </div>
 
-![Vista previa del portafolio](public/imagenes/projects/portafolio.webp)
+![Vista previa del portafolio](public/imagenes/projects/portfolio-website/portafolio.webp)
 
 ## Sobre el proyecto
 

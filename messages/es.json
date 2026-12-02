@@ -42,6 +42,10 @@
       "sourceCodeAria": "Ver código fuente de {title}",
       "liveDemoAria": "Ver demo en vivo de {title}",
       "viewProjectAria": "Ver detalles de {title}",
+      "gallery": "Galería de imágenes del proyecto",
+      "galleryIndicators": "Miniaturas del proyecto",
+      "gallerySlide": "Imagen {index} de {total}",
+      "showGallerySlide": "Mostrar imagen {index} de {total}",
       "notFound": "Proyecto no encontrado",
       "notFoundDescription": "El proyecto que buscas no existe o fue movido.",
       "browseAll": "Ver todos los proyectos"

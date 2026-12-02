@@ -63,6 +63,7 @@ export interface Project {
   role: Localized;
   year: number;
   image: string;
+  images?: readonly string[];
   tags: readonly string[];
   category: ProjectCategory;
   githubUrl?: string;
@@ -79,6 +80,7 @@ export type ProjectCardData = Pick<
   | "title"
   | "summary"
   | "image"
+  | "images"
   | "tags"
   | "category"
   | "githubUrl"

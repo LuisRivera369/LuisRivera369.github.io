@@ -1,4 +1,3 @@
-import Image from "next/image";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -13,6 +12,7 @@ import {
 import { assetPath, languageAlternates, localizedUrl } from "@/lib/site";
 import { Badge } from "@/components/ui/badge";
 import { ProjectCard } from "@/components/ui/project-card";
+import { ProjectImageCarousel } from "@/components/ui/project-image-carousel";
 import { ScrollUp } from "@/components/scroll-up";
 import FooterSection from "@/features/footer";
 
@@ -144,16 +144,12 @@ export default async function ProjectDetailPage({
               </div>
             </header>
 
-            <div className="relative mt-10 aspect-video w-full overflow-hidden rounded-2xl border border-base-content/10">
-              <Image
-                src={assetPath(project.image)}
-                alt={title}
-                fill
-                priority
-                className="object-cover"
-                sizes="(max-width: 896px) 100vw, 896px"
-              />
-            </div>
+            <ProjectImageCarousel
+              images={(project.images?.length ? project.images : [project.image]).map(
+                assetPath,
+              )}
+              alt={title}
+            />
 
             <section className="mt-12">
               <h2 className="text-xl font-bold tracking-tight">
@@ -185,7 +181,7 @@ export default async function ProjectDetailPage({
               <h2 className="text-xl font-bold tracking-tight">{td("stack")}</h2>
               <div className="mt-4 flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
-                  <Badge key={tag} variant="primary" className="text-xs">
+                  <Badge key={tag} variant="neutral" className="text-xs">
                     {tag}
                   </Badge>
                 ))}
