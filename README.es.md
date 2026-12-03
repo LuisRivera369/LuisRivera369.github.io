@@ -26,7 +26,7 @@ Este es mi portafolio personal: un sitio bilingüe (inglés / español) de una s
 
 Además del diseño, el repositorio sirve como muestra de cómo me gusta construir:
 
-- **Contenido basado en datos.** Los proyectos, cursos, habilidades y el perfil viven en archivos tipados dentro de `src/data/`, así que agregar una entrada no requiere tocar componentes.
+- **Contenido basado en datos.** Los proyectos, certificados, habilidades y el perfil viven en archivos tipados dentro de `src/data/`, así que agregar una entrada no requiere tocar componentes.
 - **Internacionalización real.** Cada idioma se prerenderiza con sus propios metadatos, URL canónica y mapa `hreflang`.
 - **Arquitectura estática primero.** El mismo build funciona en GitHub Pages, en un dominio propio o en cualquier host estático.
 - **Accesibilidad y rendimiento.** Marcado semántico, navegación por teclado, soporte para `prefers-reduced-motion` y un tema que nunca destella.
@@ -35,7 +35,7 @@ Además del diseño, el repositorio sirve como muestra de cómo me gusta constru
 
 - **Hero** con roles animados y descarga del CV.
 - **Proyectos** con filtros por categoría, páginas de caso de estudio y sugerencias de proyectos relacionados.
-- **Cursos** con filtro por institución y enlaces a credenciales.
+- **Certificados** con filtro por institución y enlaces a credenciales.
 - **Habilidades** agrupadas por área (frontend, backend, herramientas y datos).
 - **Rutas bilingües** — `/en/` y `/es/`, con sitemap, robots y metadatos por idioma.
 - **Tema claro / oscuro** aplicado antes del primer pintado (sin destello del tema incorrecto).
@@ -69,7 +69,7 @@ src/
 │   ├── seo/                 # JSON-LD
 │   └── ui/                  # Cards, badges, tabs y controles reutilizables
 ├── data/                    # Contenido tipado (única fuente de verdad)
-├── features/                # Hero, proyectos, cursos, habilidades, footer
+├── features/                # Hero, proyectos, certificados, habilidades, footer
 ├── hooks/
 ├── i18n/                    # Configuración de rutas y request
 ├── lib/                     # URLs del sitio, bootstrap del tema, utilidades
@@ -115,7 +115,7 @@ El sitio está pensado para editarse sin tocar componentes:
 | --- | --- |
 | Nombre, foto, CV y redes | `src/data/profile.ts` |
 | Proyectos y casos de estudio | `src/data/projects.ts` |
-| Cursos y credenciales | `src/data/courses.ts` |
+| Certificados y credenciales | `src/data/certificates.ts` |
 | Habilidades y categorías | `src/data/skills.ts` |
 | Textos de la interfaz (inglés / español) | `messages/en.json`, `messages/es.json` |
 | Imágenes, badges y PDFs | `public/imagenes/`, `public/documentos/` |

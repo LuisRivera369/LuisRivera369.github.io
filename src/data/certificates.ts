@@ -1,6 +1,6 @@
-import type { Course } from "@/types/content";
+import type { Certificate } from "@/types/content";
 
-export const courses: readonly Course[] = [
+export const certificates: readonly Certificate[] = [
   {
     id: "nextjs-16",
     title: {
@@ -167,6 +167,6 @@ export const courses: readonly Course[] = [
   },
 ];
 
-export function getCourses(): readonly Course[] {
-  return courses;
+export function getCertificates(): readonly Certificate[] {
+  return certificates;
 }

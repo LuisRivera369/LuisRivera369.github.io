@@ -1,14 +1,14 @@
 {
   "meta": {
     "title": "Luis Rivera | Desarrollador Full Stack",
-    "description": "Portafolio personal — proyectos, cursos y habilidades en desarrollo full stack.",
+    "description": "Portafolio personal — proyectos, certificados y habilidades en desarrollo full stack.",
     "keywords": "desarrollador full stack, Next.js, React, TypeScript, portafolio, Lima, Perú"
   },
   "nav": {
     "links": {
       "hero": "Inicio",
       "projects": "Proyectos",
-      "courses": "Cursos",
+      "certificates": "Certificados",
       "skills": "Habilidades"
     },
     "openMenu": "Abrir navegación",
@@ -52,15 +52,15 @@
       "browseAll": "Ver todos los proyectos"
     }
   },
-  "courses": {
-    "title": "Cursos",
+  "certificates": {
+    "title": "Certificados",
     "all": "Todos",
     "udemy": "Udemy",
     "cisco": "Cisco",
     "certus": "Certus",
     "idat": "IDAT",
     "devTalles": "Dev Talles",
-    "empty": "No se encontraron cursos para esta categoría.",
+    "empty": "No se encontraron certificados para esta categoría.",
     "credential": "Credencial",
     "credentialAria": "Ver credencial de {title}"
   },

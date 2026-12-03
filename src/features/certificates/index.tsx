@@ -5,23 +5,23 @@ import { SectionShell } from "@/components/layout/section-shell";
 import { CategoryTabs } from "@/components/ui/category-tabs";
 import { PaginationBar } from "@/components/ui/pagination-bar";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
-import { CourseCard } from "@/components/ui/course-card";
+import { CertificateCard } from "@/components/ui/certificate-card";
 import { usePaginatedFiltered } from "@/hooks/use-paginated-filtered";
 import {
-  courseCategoryIds,
-  type Course,
-  type CourseFilter,
+  certificateCategoryIds,
+  type Certificate,
+  type CertificateFilter,
 } from "@/types/content";
 import type { Locale } from "@/i18n/routing";
 
 const ITEMS_PER_PAGE = 4;
 
-export default function CoursesSection({
-  courses,
+export default function CertificatesSection({
+  certificates,
 }: {
-  courses: readonly Course[];
+  certificates: readonly Certificate[];
 }) {
-  const t = useTranslations("courses");
+  const t = useTranslations("certificates");
   const locale = useLocale() as Locale;
 
   const {
@@ -33,19 +33,19 @@ export default function CoursesSection({
     totalPages,
     isEmpty,
     gridRef,
-  } = usePaginatedFiltered(courses, ITEMS_PER_PAGE, "category", true);
+  } = usePaginatedFiltered(certificates, ITEMS_PER_PAGE, "category", true);
 
-  const categories: { id: CourseFilter; label: string }[] = [
+  const categories: { id: CertificateFilter; label: string }[] = [
     { id: "all", label: t("all") },
-    ...courseCategoryIds.map((id) => ({ id, label: t(id) })),
+    ...certificateCategoryIds.map((id) => ({ id, label: t(id) })),
   ];
 
   return (
-    <SectionShell id="courses" title={t("title")}>
+    <SectionShell id="certificates" title={t("title")}>
       <div className="mb-8">
-        <CategoryTabs<CourseFilter>
+        <CategoryTabs<CertificateFilter>
           categories={categories}
-          active={activeFilter as CourseFilter}
+          active={activeFilter as CertificateFilter}
           onChange={(id) => setActiveFilter(id)}
         />
       </div>
@@ -59,10 +59,10 @@ export default function CoursesSection({
               key={`page-${activeFilter}-${currentPage}`}
               className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
             >
-              {paginatedItems.map((course, index) => (
-                <CourseCard
-                  key={course.id}
-                  course={course}
+              {paginatedItems.map((certificate, index) => (
+                <CertificateCard
+                  key={certificate.id}
+                  certificate={certificate}
                   locale={locale}
                   className="card-enter"
                   style={{ animationDelay: `${index * 80}ms` }}

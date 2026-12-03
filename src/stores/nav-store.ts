@@ -8,7 +8,7 @@ export interface NavItem {
 export const NAV_ITEMS: NavItem[] = [
   { id: "hero" },
   { id: "projects" },
-  { id: "courses" },
+  { id: "certificates" },
   { id: "skills" },
 ];
 

@@ -26,7 +26,7 @@ This is my personal portfolio: a bilingual (English / Spanish) single-page site 
 
 Beyond the design, the repository doubles as a sample of how I like to build:
 
-- **Data-driven content.** Projects, courses, skills and profile data live in typed files under `src/data/`, so adding an entry does not require touching components.
+- **Data-driven content.** Projects, certificates, skills and profile data live in typed files under `src/data/`, so adding an entry does not require touching components.
 - **Real internationalization.** Every locale is prerendered, with its own metadata, canonical URL and `hreflang` map.
 - **Static-first architecture.** The same build works on GitHub Pages, a custom domain or any static host.
 - **Accessibility and performance in mind.** Semantic markup, keyboard-friendly navigation, reduced-motion support and a theme that never flashes.
@@ -35,7 +35,7 @@ Beyond the design, the repository doubles as a sample of how I like to build:
 
 - **Hero** with animated roles and a downloadable résumé.
 - **Projects** with category filters, case-study pages and related-project suggestions.
-- **Courses** with institution filters and credential links.
+- **Certificates** with institution filters and credential links.
 - **Skills** grouped by area (frontend, backend, dev tools, data tools).
 - **Bilingual routing** — `/en/` and `/es/`, with per-locale sitemap, robots and metadata.
 - **Dark / light theme** applied before first paint (no flash of the wrong theme).
@@ -69,7 +69,7 @@ src/
 │   ├── seo/                 # JSON-LD
 │   └── ui/                  # Reusable cards, badges, tabs, controls
 ├── data/                    # Typed portfolio content (single source of truth)
-├── features/                # Hero, projects, courses, skills, footer
+├── features/                # Hero, projects, certificates, skills, footer
 ├── hooks/
 ├── i18n/                    # Routing and request configuration
 ├── lib/                     # Site URLs, theme bootstrap, utilities
@@ -115,7 +115,7 @@ The site is designed to be edited without touching components:
 | --- | --- |
 | Name, photo, résumé, social links | `src/data/profile.ts` |
 | Projects and case studies | `src/data/projects.ts` |
-| Courses and credentials | `src/data/courses.ts` |
+| Certificates and credentials | `src/data/certificates.ts` |
 | Skills and categories | `src/data/skills.ts` |
 | UI copy (English / Spanish) | `messages/en.json`, `messages/es.json` |
 | Images, badges, PDFs | `public/imagenes/`, `public/documentos/` |

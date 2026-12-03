@@ -2,13 +2,13 @@ import { setRequestLocale } from "next-intl/server";
 import { ActiveSectionTracker } from "@/components/layout/active-section-tracker";
 import HeroSection from "@/features/hero";
 import ProjectsSection from "@/features/projects";
-import CoursesSection from "@/features/courses";
+import CertificatesSection from "@/features/certificates";
 import SkillsSection from "@/features/skills";
 import FooterSection from "@/features/footer";
 import { ScrollUp } from "@/components/scroll-up";
 import { PersonJsonLd } from "@/components/seo/person-json-ld";
 import { getProjectCards } from "@/data/projects";
-import { getCourses } from "@/data/courses";
+import { getCertificates } from "@/data/certificates";
 import { getSkills } from "@/data/skills";
 
 export default async function HomePage({
@@ -26,7 +26,7 @@ export default async function HomePage({
       <main>
         <HeroSection />
         <ProjectsSection projects={getProjectCards()} />
-        <CoursesSection courses={getCourses()} />
+        <CertificatesSection certificates={getCertificates()} />
         <SkillsSection skills={getSkills()} />
       </main>
 

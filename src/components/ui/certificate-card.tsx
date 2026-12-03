@@ -5,10 +5,10 @@ import type { Locale } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
 import { assetPath } from "@/lib/site";
 import { Badge } from "@/components/ui/badge";
-import type { Course } from "@/types/content";
+import type { Certificate } from "@/types/content";
 
-interface CourseCardProps {
-  course: Course;
+interface CertificateCardProps {
+  certificate: Certificate;
   locale: Locale;
   className?: string;
   style?: React.CSSProperties;
@@ -23,9 +23,14 @@ function formatDate(dateStr: string, locale: Locale): string {
   });
 }
 
-export function CourseCard({ course, locale, className, style }: CourseCardProps) {
-  const t = useTranslations("courses");
-  const title = course.title[locale];
+export function CertificateCard({
+  certificate,
+  locale,
+  className,
+  style,
+}: CertificateCardProps) {
+  const t = useTranslations("certificates");
+  const title = certificate.title[locale];
 
   return (
     <article
@@ -38,11 +43,11 @@ export function CourseCard({ course, locale, className, style }: CourseCardProps
       <div className="card-body">
         <div className="flex items-start justify-between gap-3">
           <div className="flex items-start gap-3">
-            {course.badge && (
+            {certificate.badge && (
               <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-xl p-1.5">
                 <Image
-                  src={assetPath(course.badge)}
-                  alt={course.institution}
+                  src={assetPath(certificate.badge)}
+                  alt={certificate.institution}
                   fill
                   sizes="40px"
                   className="object-contain p-0.5"
@@ -51,23 +56,23 @@ export function CourseCard({ course, locale, className, style }: CourseCardProps
             )}
             <div>
               <h3 className="card-title text-base text-base-content">{title}</h3>
-              <p className="text-sm text-base-content/70">{course.institution}</p>
+              <p className="text-sm text-base-content/70">{certificate.institution}</p>
             </div>
           </div>
         </div>
 
         <p className="mt-1 text-xs text-base-content/60">
-          {formatDate(course.date, locale)}
+          {formatDate(certificate.date, locale)}
         </p>
 
         <div className="card-actions mt-3 items-center justify-between">
           <Badge variant="neutral" className="text-xs">
-            {t(course.category)}
+            {t(certificate.category)}
           </Badge>
 
-          {course.credentialUrl && (
+          {certificate.credentialUrl && (
             <a
-              href={course.credentialUrl}
+              href={certificate.credentialUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-ghost btn-xs gap-1 text-primary"

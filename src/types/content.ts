@@ -28,15 +28,15 @@ export const projectCategoryIds = ["programming", "data"] as const;
 export type ProjectCategory = (typeof projectCategoryIds)[number];
 export type ProjectFilter = ProjectCategory | "all";
 
-export const courseCategoryIds = [
+export const certificateCategoryIds = [
   "udemy",
   "cisco",
   "certus",
   "idat",
   "devTalles",
 ] as const;
-export type CourseCategory = (typeof courseCategoryIds)[number];
-export type CourseFilter = CourseCategory | "all";
+export type CertificateCategory = (typeof certificateCategoryIds)[number];
+export type CertificateFilter = CertificateCategory | "all";
 
 export const skillCategoryIds = [
   "frontend",
@@ -87,7 +87,7 @@ export type ProjectCardData = Pick<
   | "liveUrl"
 >;
 
-export interface Course {
+export interface Certificate {
   id: string;
   title: Localized;
   institution: string;
@@ -95,7 +95,7 @@ export interface Course {
   /** ISO date (`YYYY-MM-DD`). */
   date: string;
   credentialUrl?: string;
-  category: CourseCategory;
+  category: CertificateCategory;
 }
 
 export interface Skill {

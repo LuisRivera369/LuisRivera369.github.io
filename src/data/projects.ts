@@ -275,8 +275,8 @@ export const projects: readonly Project[] = [
       es: "Portafolio personal construido con Next.js 16, renderizado estático por idioma y daisyUI v5.",
     },
     description: {
-      en: "This site. A single-page portfolio with projects, courses and skills, plus a detail page per project. Every locale is prerendered at build time, metadata and hreflang are generated per language, and the theme is applied by a blocking script so there is no flash of the wrong colours.",
-      es: "Este sitio. Un portafolio de una sola página con proyectos, cursos y habilidades, más una página de detalle por proyecto. Cada idioma se prerenderiza en el build, los metadatos y el hreflang se generan por idioma, y el tema se aplica con un script bloqueante para evitar el destello de colores incorrectos.",
+      en: "This site. A single-page portfolio with projects, certificates and skills, plus a detail page per project. Every locale is prerendered at build time, metadata and hreflang are generated per language, and the theme is applied by a blocking script so there is no flash of the wrong colours.",
+      es: "Este sitio. Un portafolio de una sola página con proyectos, certificados y habilidades, más una página de detalle por proyecto. Cada idioma se prerenderiza en el build, los metadatos y el hreflang se generan por idioma, y el tema se aplica con un script bloqueante para evitar el destello de colores incorrectos.",
     },
     highlights: {
       en: [
