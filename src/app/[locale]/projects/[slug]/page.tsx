@@ -86,7 +86,7 @@ export default async function ProjectDetailPage({
   return (
     <>
       <main className="pt-16">
-        <article className="px-4 py-16">
+        <article className="px-4 py-12 sm:py-16">
           <div className="mx-auto max-w-4xl">
             <Link
               href="/#projects"
@@ -96,18 +96,18 @@ export default async function ProjectDetailPage({
               {td("back")}
             </Link>
 
-            <header className="mt-8">
+            <header className="mt-6 sm:mt-8">
               <p className="text-xs font-bold uppercase tracking-widest text-primary">
                 {t(project.category)}
               </p>
-              <h1 className="mt-2 text-4xl font-bold tracking-tight md:text-5xl">
+              <h1 className="project-title mt-2 font-bold">
                 {title}
               </h1>
-              <p className="mt-4 max-w-3xl text-lg text-base-content/70">
+              <p className="project-summary mt-3 text-base-content/70">
                 {project.summary[loc]}
               </p>
 
-              <dl className="mt-6 flex flex-wrap gap-x-8 gap-y-2 text-sm">
+              <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-2 text-xs sm:text-sm">
                 <div className="flex items-center gap-2">
                   <dt className="text-base-content/50">{td("role")}:</dt>
                   <dd className="font-semibold">{project.role[loc]}</dd>
@@ -151,49 +151,76 @@ export default async function ProjectDetailPage({
               alt={title}
             />
 
-            <section className="mt-12">
-              <h2 className="text-xl font-bold tracking-tight">
-                {td("overview")}
-              </h2>
-              <p className="mt-4 leading-relaxed text-base-content/80">
-                {project.description[loc]}
-              </p>
-            </section>
+            <div className="mt-10 grid gap-10 sm:mt-12 lg:grid-cols-[minmax(0,1fr)_9rem]">
+              <div className="space-y-8 sm:space-y-10">
+                <section id="overview" className="scroll-mt-24">
+                  <h2 className="project-section-title">{td("overview")}</h2>
+                  <p className="project-prose mt-2 text-base-content/75">
+                    {project.description[loc]}
+                  </p>
+                </section>
 
-            <section className="mt-10">
-              <h2 className="text-xl font-bold tracking-tight">
-                {td("highlights")}
-              </h2>
-              <ul className="mt-4 space-y-3">
-                {project.highlights[loc].map((item) => (
-                  <li key={item} className="flex gap-3 text-base-content/80">
-                    <span
-                      aria-hidden="true"
-                      className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary"
-                    />
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </section>
+                <section id="highlights" className="scroll-mt-24">
+                  <h2 className="project-section-title">{td("highlights")}</h2>
+                  <ul className="project-prose mt-2 space-y-2.5">
+                    {project.highlights[loc].map((item) => (
+                      <li
+                        key={item}
+                        className="flex gap-3 text-base-content/75"
+                      >
+                        <span
+                          aria-hidden="true"
+                          className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary"
+                        />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </section>
 
-            <section className="mt-10">
-              <h2 className="text-xl font-bold tracking-tight">{td("stack")}</h2>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {project.tags.map((tag) => (
-                  <Badge key={tag} variant="neutral" className="text-xs">
-                    {tag}
-                  </Badge>
-                ))}
+                <section id="stack" className="scroll-mt-24">
+                  <h2 className="project-section-title">{td("stack")}</h2>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {project.tags.map((tag) => (
+                      <Badge key={tag} variant="neutral" className="text-xs">
+                        {tag}
+                      </Badge>
+                    ))}
+                  </div>
+                </section>
               </div>
-            </section>
+
+              <aside className="hidden lg:block">
+                <nav aria-label={td("onThisPage")} className="sticky top-24">
+                  <p className="text-xs font-semibold uppercase tracking-widest text-base-content/50">
+                    {td("onThisPage")}
+                  </p>
+                  <ul className="mt-3 space-y-1 border-l border-base-content/10">
+                    {[
+                      { id: "overview", label: td("overview") },
+                      { id: "highlights", label: td("highlights") },
+                      { id: "stack", label: td("stack") },
+                    ].map((item) => (
+                      <li key={item.id}>
+                        <a
+                          href={`#${item.id}`}
+                          className="-ml-px block border-l-2 border-transparent py-1.5 pl-3 text-sm text-base-content/60 transition-colors hover:border-primary hover:text-primary"
+                        >
+                          {item.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </nav>
+              </aside>
+            </div>
           </div>
         </article>
 
         {related.length > 0 && (
-          <section className="bg-base-200 px-4 py-16">
+          <section className="bg-base-200 px-4 py-12 sm:py-16">
             <div className="mx-auto max-w-6xl">
-              <h2 className="text-2xl font-bold tracking-tight">
+              <h2 className="text-xl font-bold tracking-tight sm:text-2xl">
                 {td("related")}
               </h2>
               <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

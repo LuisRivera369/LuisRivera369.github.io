@@ -10,6 +10,52 @@
   --color-brand-orange: #f97316;
 }
 
+/* ── Project detail typography scale ── */
+/* Centralised so the detail page stays consistent and easy to tune. */
+@layer components {
+  .project-title {
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  .project-summary {
+    max-width: 60ch;
+    font-size: 0.875rem;
+    line-height: 1.65;
+    text-wrap: pretty;
+  }
+
+  .project-section-title {
+    font-size: 1rem;
+    line-height: 1.4;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  .project-prose {
+    max-width: 65ch;
+    font-size: 0.875rem;
+    line-height: 1.75;
+    text-wrap: pretty;
+  }
+
+  @media (min-width: 640px) {
+    .project-summary {
+      font-size: 0.9375rem;
+    }
+
+    .project-section-title {
+      font-size: 1.125rem;
+    }
+
+    .project-prose {
+      font-size: 0.9375rem;
+    }
+  }
+}
+
 /* ── Smooth scroll global ── */
 /* `auto` here: the JS helper owns the animation. Leaving this on `smooth`
    would queue a second, competing animation. The navbar offset lives in
