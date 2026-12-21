@@ -151,7 +151,7 @@ export default async function ProjectDetailPage({
               alt={title}
             />
 
-            <div className="mt-10 grid gap-10 sm:mt-12 lg:grid-cols-[minmax(0,1fr)_9rem]">
+            <div className="mt-10 sm:mt-12">
               <div className="space-y-8 sm:space-y-10">
                 <section id="overview" className="scroll-mt-24">
                   <h2 className="project-section-title">{td("overview")}</h2>
@@ -189,30 +189,6 @@ export default async function ProjectDetailPage({
                   </div>
                 </section>
               </div>
-
-              <aside className="hidden lg:block">
-                <nav aria-label={td("onThisPage")} className="sticky top-24">
-                  <p className="text-xs font-semibold uppercase tracking-widest text-base-content/50">
-                    {td("onThisPage")}
-                  </p>
-                  <ul className="mt-3 space-y-1 border-l border-base-content/10">
-                    {[
-                      { id: "overview", label: td("overview") },
-                      { id: "highlights", label: td("highlights") },
-                      { id: "stack", label: td("stack") },
-                    ].map((item) => (
-                      <li key={item.id}>
-                        <a
-                          href={`#${item.id}`}
-                          className="-ml-px block border-l-2 border-transparent py-1.5 pl-3 text-sm text-base-content/60 transition-colors hover:border-primary hover:text-primary"
-                        >
-                          {item.label}
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </nav>
-              </aside>
             </div>
           </div>
         </article>
