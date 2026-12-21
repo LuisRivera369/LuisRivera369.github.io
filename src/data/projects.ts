@@ -146,6 +146,55 @@ export const projects: readonly Project[] = [
     liveUrl: "https://pizza-hot-web.vercel.app/",
   },
   {
+    slug: "backend-api-stock-manager",
+    title: {
+      en: "Stock Manager API",
+      es: "Stock Manager API",
+    },
+    summary: {
+      en: "REST inventory API with per-user movement auditing, built on Express 5, TypeScript and PostgreSQL.",
+      es: "API REST de inventario con auditoría de movimientos por usuario, construida con Express 5, TypeScript y PostgreSQL.",
+    },
+    description: {
+      en: "A modular inventory and audit API with strict TypeScript and a layered architecture: route → middleware → controller → service → repository → Prisma. Stock changes are transactional, so a movement updates the product stock and records its audit entry in one operation. Security is on by default: the JWT lives in an HttpOnly cookie, passwords use bcrypt, every route validates input with Zod, and the EMPLOYEE/ADMIN roles come from the token.",
+      es: "API modular de inventario y auditoría con TypeScript estricto y arquitectura en capas: route → middleware → controller → service → repository → Prisma. Los cambios de stock son transaccionales: un movimiento actualiza el stock del producto y registra su auditoría en una sola operación. La seguridad viene por defecto: el JWT vive en una cookie HttpOnly, las contraseñas usan bcrypt, cada ruta valida la entrada con Zod y los roles EMPLOYEE/ADMIN salen del token.",
+    },
+    highlights: {
+      en: [
+        "Transactional stock movements: one operation updates the product and writes the audit entry",
+        "JWT in an HttpOnly cookie with RBAC roles (EMPLOYEE/ADMIN) validated from the token",
+        "Zod validation on every route, rate limiting, Helmet headers and soft delete for products",
+        "49 unit and integration tests with Jest and Supertest, plus OpenAPI docs served at /api-docs",
+      ],
+      es: [
+        "Movimientos de stock transaccionales: una sola operación actualiza el producto y escribe la auditoría",
+        "JWT en cookie HttpOnly con roles RBAC (EMPLOYEE/ADMIN) validados desde el token",
+        "Validación con Zod en todas las rutas, rate limiting, cabeceras de Helmet y soft delete de productos",
+        "49 pruebas unitarias y de integración con Jest y Supertest, más documentación OpenAPI en /api-docs",
+      ],
+    },
+    role: {
+      en: "Backend Developer",
+      es: "Desarrollador Backend",
+    },
+    year: 2026,
+    image: "/imagenes/projects/backend-api-stock-manager/backend-api-almacen.webp",
+    tags: [
+      "Node.js",
+      "Express 5",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Zod",
+      "JWT",
+      "Jest",
+      "Swagger",
+      "Docker",
+    ],
+    category: "programming",
+    githubUrl: "https://github.com/LuisRivera369/stock-manager-api",
+  },
+  {
     slug: "pokedex-app",
     title: {
       en: "Pokedex App",
@@ -304,56 +353,7 @@ export const projects: readonly Project[] = [
     category: "programming",
     githubUrl: "https://github.com/LuisRivera369/portfolio",
     liveUrl: "https://luisrivera.dev",
-  },
-  {
-    slug: "backend-api-stock-manager",
-    title: {
-      en: "Stock Manager API",
-      es: "Stock Manager API",
-    },
-    summary: {
-      en: "REST inventory API with per-user movement auditing, built on Express 5, TypeScript and PostgreSQL.",
-      es: "API REST de inventario con auditoría de movimientos por usuario, construida con Express 5, TypeScript y PostgreSQL.",
-    },
-    description: {
-      en: "A modular inventory and audit API with strict TypeScript and a layered architecture: route → middleware → controller → service → repository → Prisma. Stock changes are transactional, so a movement updates the product stock and records its audit entry in one operation. Security is on by default: the JWT lives in an HttpOnly cookie, passwords use bcrypt, every route validates input with Zod, and the EMPLOYEE/ADMIN roles come from the token.",
-      es: "API modular de inventario y auditoría con TypeScript estricto y arquitectura en capas: route → middleware → controller → service → repository → Prisma. Los cambios de stock son transaccionales: un movimiento actualiza el stock del producto y registra su auditoría en una sola operación. La seguridad viene por defecto: el JWT vive en una cookie HttpOnly, las contraseñas usan bcrypt, cada ruta valida la entrada con Zod y los roles EMPLOYEE/ADMIN salen del token.",
-    },
-    highlights: {
-      en: [
-        "Transactional stock movements: one operation updates the product and writes the audit entry",
-        "JWT in an HttpOnly cookie with RBAC roles (EMPLOYEE/ADMIN) validated from the token",
-        "Zod validation on every route, rate limiting, Helmet headers and soft delete for products",
-        "49 unit and integration tests with Jest and Supertest, plus OpenAPI docs served at /api-docs",
-      ],
-      es: [
-        "Movimientos de stock transaccionales: una sola operación actualiza el producto y escribe la auditoría",
-        "JWT en cookie HttpOnly con roles RBAC (EMPLOYEE/ADMIN) validados desde el token",
-        "Validación con Zod en todas las rutas, rate limiting, cabeceras de Helmet y soft delete de productos",
-        "49 pruebas unitarias y de integración con Jest y Supertest, más documentación OpenAPI en /api-docs",
-      ],
-    },
-    role: {
-      en: "Backend Developer",
-      es: "Desarrollador Backend",
-    },
-    year: 2026,
-    image: "/imagenes/projects/backend-api-stock-manager/backend-api-almacen.webp",
-    tags: [
-      "Node.js",
-      "Express 5",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "Zod",
-      "JWT",
-      "Jest",
-      "Swagger",
-      "Docker",
-    ],
-    category: "programming",
-    githubUrl: "https://github.com/LuisRivera369/stock-manager-api",
-  },
+  }
 ];
 
 export function getProjects(): readonly Project[] {
