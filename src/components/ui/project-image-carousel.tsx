@@ -110,15 +110,23 @@ export function ProjectImageCarousel({
               })}
               aria-roledescription="slide"
               aria-hidden={activeIndex !== index}
-              className="carousel-item relative aspect-video w-full"
+              className="carousel-item relative aspect-video w-full overflow-hidden bg-base-300/40"
             >
+              <Image
+                src={image}
+                alt=""
+                aria-hidden="true"
+                fill
+                sizes="(max-width: 896px) 100vw, 896px"
+                className="scale-110 object-cover blur-lg"
+              />
               <Image
                 src={image}
                 alt={alt}
                 fill
                 priority={index === 0}
                 sizes="(max-width: 896px) 100vw, 896px"
-                className="object-cover"
+                className="object-contain"
               />
             </div>
           ))}
@@ -165,7 +173,7 @@ export function ProjectImageCarousel({
                 })}
                 aria-pressed={activeIndex === index}
                 onClick={() => goToSlide(index)}
-                className={`relative h-12 w-20 shrink-0 overflow-hidden rounded-lg border-2 transition-opacity sm:h-16 sm:w-28 ${
+                className={`relative h-12 w-20 shrink-0 overflow-hidden rounded-lg border-2 bg-base-300/40 transition-opacity sm:h-16 sm:w-28 ${
                   activeIndex === index
                     ? "border-primary opacity-100"
                     : "border-base-content/20 opacity-60 hover:opacity-100"
@@ -177,7 +185,15 @@ export function ProjectImageCarousel({
                   aria-hidden="true"
                   fill
                   sizes="112px"
-                  className="object-cover"
+                  className="scale-125 object-cover blur-sm"
+                />
+                <Image
+                  src={image}
+                  alt=""
+                  aria-hidden="true"
+                  fill
+                  sizes="112px"
+                  className="object-contain"
                 />
               </button>
             ))}

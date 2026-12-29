@@ -92,9 +92,12 @@ export const projects: readonly Project[] = [
       es: "Desarrollador Full Stack",
     },
     year: 2025,
-    image: "/imagenes/projects/taskuy/taskuy-tablero.webp",
+    image: "/imagenes/projects/taskuy/taskuy-tablero-tasks.webp",
     images: [
-      "/imagenes/projects/taskuy/taskuy-tablero.webp",
+      "/imagenes/projects/taskuy/taskuy-tablero-tasks.webp",
+      "/imagenes/projects/taskuy/taskuy-tablero-custom.webp",
+      "/imagenes/projects/taskuy/taskuy-tablero-labels.webp",
+      "/imagenes/projects/taskuy/taskuy-tablero-members.webp",
       "/imagenes/projects/taskuy/taskuy-tablero-menu.webp",
     ],
     tags: [

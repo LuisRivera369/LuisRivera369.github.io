@@ -34,32 +34,42 @@ export function ProjectCard({
       )}
       style={style}
     >
-      <figure className="relative aspect-video w-full overflow-hidden rounded-t-box">
+      <figure className="relative aspect-video w-full overflow-hidden rounded-t-box bg-base-300/40">
         <Link
           href={href}
           aria-label={t("viewProjectAria", { title })}
           className="group relative block h-full w-full"
         >
-          <Image
-            src={assetPath(images[0])}
-            alt={title}
-            fill
-            className={cn(
-              "object-cover transition-opacity duration-300",
-              images.length > 1 && "group-hover:opacity-0 group-focus-visible:opacity-0 motion-reduce:transition-none",
-            )}
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-          />
-          {images.length > 1 && (
-            <Image
-              src={assetPath(images[1])}
-              alt=""
-              aria-hidden="true"
-              fill
-              className="object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transition-none"
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-            />
-          )}
+          {images.slice(0, 2).map((image, index) => (
+            <div
+              key={image}
+              aria-hidden={index === 1 ? true : undefined}
+              className={cn(
+                "absolute inset-0 transition-opacity duration-300 motion-reduce:transition-none",
+                index === 1
+                  ? "opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100"
+                  : images.length > 1
+                    ? "opacity-100 group-hover:opacity-0 group-focus-visible:opacity-0"
+                    : "opacity-100",
+              )}
+            >
+              <Image
+                src={assetPath(image)}
+                alt=""
+                aria-hidden="true"
+                fill
+                className="scale-110 object-cover blur-lg"
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              />
+              <Image
+                src={assetPath(image)}
+                alt={index === 0 ? title : ""}
+                fill
+                className="object-contain"
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              />
+            </div>
+          ))}
         </Link>
       </figure>
 
