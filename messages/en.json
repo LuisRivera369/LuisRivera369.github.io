@@ -46,6 +46,8 @@
       "galleryIndicators": "Project image thumbnails",
       "gallerySlide": "Image {index} of {total}",
       "showGallerySlide": "Show image {index} of {total}",
+      "galleryPrev": "Previous image",
+      "galleryNext": "Next image",
       "notFound": "Project not found",
       "notFoundDescription": "The project you are looking for does not exist or has been moved.",
       "browseAll": "Browse all projects"

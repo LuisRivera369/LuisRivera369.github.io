@@ -46,6 +46,8 @@
       "galleryIndicators": "Miniaturas del proyecto",
       "gallerySlide": "Imagen {index} de {total}",
       "showGallerySlide": "Mostrar imagen {index} de {total}",
+      "galleryPrev": "Imagen anterior",
+      "galleryNext": "Imagen siguiente",
       "notFound": "Proyecto no encontrado",
       "notFoundDescription": "El proyecto que buscas no existe o fue movido.",
       "browseAll": "Ver todos los proyectos"
