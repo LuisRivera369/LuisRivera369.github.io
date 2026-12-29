@@ -153,18 +153,7 @@ export const certificates: readonly Certificate[] = [
     credentialUrl:
       "https://drive.google.com/file/d/1iZFbdgUzLK1XjDN0Lrr0yNDVOukbdUmu/view",
     category: "idat",
-  },
-  {
-    id: "sql-server",
-    title: {
-      en: "SQL Server Database Administration",
-      es: "Administración de Bases de Datos SQL Server",
-    },
-    institution: "IDAT",
-    badge: "/imagenes/badges/idat.webp",
-    date: "2024-09-30",
-    category: "idat",
-  },
+  }
 ];
 
 export function getCertificates(): readonly Certificate[] {
