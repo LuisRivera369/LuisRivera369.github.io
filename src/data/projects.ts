@@ -37,7 +37,6 @@ export const projects: readonly Project[] = [
     image: "/imagenes/projects/andes-shop/andes-shop-home.webp",
     images: [
       "/imagenes/projects/andes-shop/andes-shop-home.webp",
-      "/imagenes/projects/andes-shop/andes-shop-catalog.webp",
       "/imagenes/projects/andes-shop/andes-shop-detalle-producto.webp",
       "/imagenes/projects/andes-shop/andes-shop-finalizar-compra.webp",
       "/imagenes/projects/andes-shop/andes-shop-pasarella-tarjetas.webp",
