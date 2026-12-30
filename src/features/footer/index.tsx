@@ -18,7 +18,7 @@ export default async function FooterSection() {
           {/* {t("copyrightPrefix", { year })} */}
           {t("copyrightPrefix")}
           <a
-            href={profile.social.linkedin}
+            href={profile.social.github}
             target="_blank"
             rel="noopener noreferrer"
             className="text-primary"
