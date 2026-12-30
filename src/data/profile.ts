@@ -9,7 +9,7 @@ export const profile: Profile = {
   photo: "/imagenes/fotos/me.webp",
   cvUrl: "/documentos/CV-Luis-Rivera.pdf",
   social: {
-    linkedin: "https://www.linkedin.com/in/luis-rivera-a98166221",
+    linkedin: "https://www.linkedin.com/in/luis-rivera-huarcaya-a98166221/",
     github: "https://github.com/LuisRivera369",
     email: "mailto:luis.rivera.dev.99@gmail.com",
     whatsapp: "https://wa.me/51926205733",

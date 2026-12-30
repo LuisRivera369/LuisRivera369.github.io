@@ -20,13 +20,13 @@ export const projects: readonly Project[] = [
         "Checkout integration with Mercado Pago and an order confirmation flow",
         "Admin dashboard for products, customers and live inventory levels",
         "Typed data layer with TanStack Query and Zustand for cart state",
-        "Responsive storefront built with Tailwind CSS and daisyUI components",
+        "Responsive storefront built with Tailwind CSS and Shark UI components",
       ],
       es: [
         "Integración de checkout con Mercado Pago y flujo de confirmación de pedidos",
         "Panel de administración para productos, clientes y niveles de inventario en vivo",
         "Capa de datos tipada con TanStack Query y Zustand para el estado del carrito",
-        "Tienda responsive construida con Tailwind CSS y componentes de daisyUI",
+        "Tienda responsive construida con Tailwind CSS y componentes de Shark UI",
       ],
     },
     role: {

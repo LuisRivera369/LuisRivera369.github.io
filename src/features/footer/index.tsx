@@ -23,7 +23,7 @@ export default async function FooterSection() {
             rel="noopener noreferrer"
             className="text-primary"
           >
-            @Luis Rivera
+            @Luis_Rivera
           </a>
         </p>
       </div>
